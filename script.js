@@ -2,6 +2,7 @@ const menuButton = document.querySelector('.menu-toggle');
 const menu = document.querySelector('.main-menu');
 const header = document.querySelector('[data-header]');
 const year = document.querySelector('#year');
+const mobileContact = document.querySelector('.mobile-contact');
 
 function closeMenu() {
   if (!menuButton || !menu) return;
@@ -25,6 +26,7 @@ document.addEventListener('keydown', (event) => {
 let headerTicking = false;
 const updateHeader = () => {
   header?.classList.toggle('is-scrolled', window.scrollY > 12);
+  mobileContact?.classList.toggle('is-visible', window.scrollY > 420);
   headerTicking = false;
 };
 window.addEventListener('load', updateHeader, { once: true });
@@ -49,3 +51,22 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
 } else {
   revealItems.forEach((item) => item.classList.add('is-visible'));
 }
+
+const filterButtons = document.querySelectorAll('[data-filter]');
+const galleryItems = document.querySelectorAll('[data-category]');
+
+filterButtons.forEach((button) => {
+  button.addEventListener('click', () => {
+    const selected = button.dataset.filter;
+
+    filterButtons.forEach((candidate) => {
+      const active = candidate === button;
+      candidate.classList.toggle('is-active', active);
+      candidate.setAttribute('aria-pressed', String(active));
+    });
+
+    galleryItems.forEach((item) => {
+      item.hidden = selected !== 'all' && item.dataset.category !== selected;
+    });
+  });
+});

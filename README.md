@@ -18,7 +18,16 @@ Abrir `http://localhost:4173`.
 - `assets/` — logo y fotografías optimizadas en WebP con fallback JPG.
 - `backups/` — snapshot de la primera versión previa al rediseño.
 
+La versión actual incorpora fotografías reales aportadas por Jennifer: colección argentina, fútbol, anime, tarot, calcos y fluorescentes. La galería se puede filtrar por temática.
+
 No usa framework ni proceso de build; se puede subir directamente a Hostinger.
+
+## Estado de la preview
+
+- Diseño mobile-first verificado en 320, 360, 390, 620, 768, 1024 y 1440 px.
+- Galería, filtros, menú móvil y CTA móvil probados en navegador real.
+- La preview lleva `noindex, nofollow` hasta la revisión de Brian/Jennifer.
+- La URL pública de revisión se registra aquí después del despliegue.
 
 ## Datos que faltan antes de publicar
 
