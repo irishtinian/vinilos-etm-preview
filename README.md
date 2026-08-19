@@ -27,7 +27,8 @@ No usa framework ni proceso de build; se puede subir directamente a Hostinger.
 - Diseño mobile-first verificado en 320, 360, 390, 620, 768, 1024 y 1440 px.
 - Galería, filtros, menú móvil y CTA móvil probados en navegador real.
 - La preview lleva `noindex, nofollow` hasta la revisión de Brian/Jennifer.
-- La URL pública de revisión se registra aquí después del despliegue.
+- Preview pública de revisión: <https://irishtinian.github.io/vinilos-etm-preview/>
+- Código/versionado: <https://github.com/irishtinian/vinilos-etm-preview>
 
 ## Datos que faltan antes de publicar
 
